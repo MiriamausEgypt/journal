@@ -27,14 +27,6 @@ jobs:
           hugo-version: '0.169.0'
           extended: true
 
-      - name: Setup Go
-        uses: actions/setup-go@v5
-        with:
-          go-version: 'stable'
-
-      - name: Resolve theme module
-        run: hugo mod tidy
-
       - name: Build
         run: hugo --minify
 
