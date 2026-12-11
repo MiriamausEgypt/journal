@@ -1,0 +1,18 @@
+baseURL = "https://miriamausegypt.github.io/journal/"
+defaultContentLanguage = "zh-cn"
+enableRobotsTXT = true
+summaryLength = 30
+hasCJKLanguage = true
+enableEmoji = true
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+  author = "authors"
+  series = "series"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[pagination]
+  pagerSize = 10

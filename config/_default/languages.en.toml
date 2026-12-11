@@ -1,0 +1,21 @@
+locale = "en"
+label = "English"
+weight = 2
+title = "My Journal"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "Notes and thoughts"
+
+[params.author]
+  name = "Your Name"
+  email = "you@example.com"
+  image = "img/avatar.png"
+  headline = "A short headline about you"
+  bio = "More about you"
+  links = [
+    { github = "https://github.com/MiriamausEgypt" },
+  ]
