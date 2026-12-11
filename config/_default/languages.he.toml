@@ -1,0 +1,20 @@
+locale="he"
+label="מִרְיָם"
+weight=3
+title="מִרְיָם"
+[params]
+  displayName = "מִרְיָם"
+  isoCode = "he"
+  rtl = true
+  dateFormat = "2 בינואר 2006"
+  description = "היומן שלי"
+
+[params.author]
+  name = "Mariam"
+  email = "you@example.com"
+  image = "img/avatar.png"
+  headline = "שורה אחת עליך"
+  bio = "עוד פרטים עליך"
+  links = [
+    { github = "https://github.com/MiriamausEgypt" },
+  ]

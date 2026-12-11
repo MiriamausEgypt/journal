@@ -1,0 +1,14 @@
+[[main]]
+  name = "בלוג"
+  pageRef = "blog"
+  weight = 10
+
+[[main]]
+  name = "קטגוריות"
+  pageRef = "categories"
+  weight = 20
+
+[[main]]
+  name = "תגיות"
+  pageRef = "tags"
+  weight = 30
