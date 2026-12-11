@@ -1,5 +1,3 @@
-theme = "blowfish"
-
 baseURL = "https://miriamausegypt.github.io/journal/"
 defaultContentLanguage = "zh-cn"
 enableRobotsTXT = true
